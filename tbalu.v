@@ -1,6 +1,6 @@
 `timescale 1ns/1ps
 
-module alutb;
+module tbalu;
 
     reg a;
     reg b;
